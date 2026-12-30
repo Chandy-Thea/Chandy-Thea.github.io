@@ -4,6 +4,24 @@ const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
+// Mobile menu drawer
+const menuToggle = document.querySelector('.menu-toggle');
+const mobileMenu = document.getElementById('mobile-menu');
+if (menuToggle && mobileMenu) {
+  const setMenu = (open) => {
+    menuToggle.classList.toggle('open', open);
+    mobileMenu.classList.toggle('open', open);
+    nav.classList.toggle('menu-open', open);
+    document.body.classList.toggle('menu-open', open);
+    menuToggle.setAttribute('aria-expanded', String(open));
+    mobileMenu.setAttribute('aria-hidden', String(!open));
+  };
+  menuToggle.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
+  mobileMenu.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && mobileMenu.classList.contains('open')) setMenu(false); });
+  window.addEventListener('resize', () => { if (window.innerWidth > 900 && mobileMenu.classList.contains('open')) setMenu(false); });
+}
+
 // Reveal on scroll
 const io = new IntersectionObserver((entries) => {
   entries.forEach((e) => {
@@ -24,13 +42,17 @@ document.querySelectorAll('.accordion').forEach((acc) => {
   });
 });
 
-// Budget chip selection
-document.querySelectorAll('.chips.selectable button').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    btn.parentElement.querySelectorAll('button').forEach((b) => b.classList.remove('active'));
-    btn.classList.add('active');
+// Copy email button
+const copyBtn = document.querySelector('.copy-email');
+if (copyBtn) {
+  copyBtn.addEventListener('click', () => {
+    navigator.clipboard?.writeText(copyBtn.dataset.copy).then(() => {
+      const orig = copyBtn.textContent;
+      copyBtn.textContent = 'Copied!';
+      setTimeout(() => { copyBtn.textContent = orig; }, 2000);
+    });
   });
-});
+}
 
 // Footer year
 document.getElementById('year').textContent = new Date().getFullYear();

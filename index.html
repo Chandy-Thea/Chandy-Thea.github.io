@@ -3,8 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name — Full Stack Developer</title>
-  <meta name="description" content="Full stack developer building the web that carries real businesses." />
+  <title>Thea Chandy — Flutter Developer</title>
+  <meta name="description" content="Thea Chandy — self-taught Flutter developer and IT Engineering student building reliable cross-platform mobile apps." />
+  <!-- Link preview (Open Graph & Twitter) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://chandy-thea.github.io/" />
+  <meta property="og:title" content="Thea Chandy — Flutter Developer" />
+  <meta property="og:description" content="Self-taught Flutter developer &amp; IT Engineering student building clean, reliable cross-platform mobile apps." />
+  <meta property="og:image" content="https://chandy-thea.github.io/assets/heading_image.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Thea Chandy — Flutter Developer" />
+  <meta name="twitter:description" content="Self-taught Flutter developer &amp; IT Engineering student building clean, reliable cross-platform mobile apps." />
+  <meta name="twitter:image" content="https://chandy-thea.github.io/assets/heading_image.jpeg" />
+  <meta name="theme-color" content="#0b0b0b" />
+  <link rel="icon" type="image/png" href="assets/favicon-circle.png" />
+  <link rel="apple-touch-icon" href="assets/favicon-circle.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
@@ -15,7 +28,7 @@
   <!-- ============ NAV ============ -->
   <header class="nav">
     <div class="container nav-inner">
-      <a href="#" class="logo"><span class="logo-dot"></span>Your Name</a>
+      <a href="#" class="logo"><img src="assets/favicon.jpg" alt="Thea Chandy" class="logo-dot" />Thea Chandy</a>
       <nav class="nav-links">
         <a href="#about">About</a>
         <a href="#resume">Resume</a>
@@ -25,11 +38,29 @@
         <a href="#contact">Contact</a>
       </nav>
       <div class="nav-right">
-        <span class="status"><span class="pulse"></span>Available for work</span>
-        <a href="#contact" class="btn btn-light btn-sm">Book a call</a>
+        <span class="status"><span class="pulse"></span>Open to work</span>
+        <a href="#contact" class="btn btn-light btn-sm nav-cta">Contact me</a>
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
   </header>
+
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <nav class="mobile-menu-links">
+      <a href="#about">About</a>
+      <a href="#resume">Resume</a>
+      <a href="#projects">Projects</a>
+      <a href="#stack">Stack</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <span class="status"><span class="pulse"></span>Open to work</span>
+      <a href="#contact" class="btn btn-light">Contact me <span>→</span></a>
+    </div>
+  </div>
 
   <!-- ============ HERO ============ -->
   <section class="hero">
@@ -37,37 +68,40 @@
     <div class="container hero-grid">
       <div class="hero-left reveal">
         <span class="eyebrow">Introduction</span>
-        <h1>Building the web<br />that carries <em>real</em><br />businesses.</h1>
-        <p class="hero-sub">I'm a full stack developer who turns messy requirements into fast, stable products. From the database to the pixels, I build software that clients actually rely on every day.</p>
+        <blockquote class="hero-quote">
+          <h1>Great apps<br />aren't <span class="strike">seen.</span><br />They're <em>felt.</em></h1>
+          <cite><span class="cite-line"></span>Thea Chandy, Flutter Developer</cite>
+        </blockquote>
+        <p class="hero-sub">I'm Thea Chandy, a self-taught Flutter developer and IT Engineering student. I turn complex requirements into reliable, well-structured cross-platform apps — with a focus on UI/UX precision, clean state management and maintainable code.</p>
         <div class="tags">
-          <span>Full Stack</span><span>Backend</span><span>React</span><span>Node.js</span><span>Cloud</span>
+          <span>Flutter</span><span>Dart</span><span>Mobile Apps</span><span>Laravel API</span><span>Firebase</span>
         </div>
         <div class="hero-cards">
           <div class="stat-card light">
-            <small>Years building for the web</small>
-            <strong>8+</strong>
+            <small>Mobile apps built end to end</small>
+            <strong>3+</strong>
           </div>
           <div class="stat-card dark">
-            <small>Lighthouse score average</small>
-            <strong>99</strong>
+            <small>Programming languages: Dart, Java, C++, C</small>
+            <strong>4</strong>
           </div>
         </div>
         <div class="hero-actions">
-          <a href="#contact" class="btn btn-light">Hire me <span>↗</span></a>
+          <a href="assets/Thea_Chandy_CV.pdf" download class="btn btn-light">Download CV <span>↓</span></a>
           <a href="#projects" class="btn btn-ghost">View my projects <span>→</span></a>
         </div>
       </div>
 
       <div class="hero-right reveal">
         <div class="profile-card">
-          <div class="profile-top"><span class="pulse"></span> Open to new projects</div>
+          <div class="profile-top"><span class="pulse"></span> Open to work</div>
           <div class="profile-photo">
-            <!-- Replace with your photo: <img src="assets/me.jpg" alt="Your Name"> -->
             <div class="silhouette"></div>
+            <img src="assets/heading_image.jpeg" alt="Thea Chandy" onerror="this.remove()" />
           </div>
           <div class="profile-info">
-            <strong>Your Name</strong>
-            <small>Full Stack Developer · Based in Your City</small>
+            <strong>Thea Chandy</strong>
+            <small>Flutter Developer · Phnom Penh, Cambodia</small>
           </div>
           <a href="#contact" class="profile-btn">Let's work together <span>→</span></a>
         </div>
@@ -79,10 +113,10 @@
   <div class="tech-marquee">
     <div class="marquee-track">
       <div class="marquee-group">
-        <span>Django</span><i>•</i><span>Next.js</span><i>•</i><span>React</span><i>•</i><span>Django REST Framework</span><i>•</i><span>Node.js</span><i>•</i><span>PostgreSQL</span><i>•</i><span>TypeScript</span><i>•</i><span>Celery</span><i>•</i><span>Redis</span><i>•</i><span>Tailwind CSS</span><i>•</i><span>Docker</span><i>•</i><span>Nginx</span><i>•</i><span>AWS</span><i>•</i><span>MongoDB</span><i>•</i>
+        <span>Flutter</span><i>•</i><span>Dart</span><i>•</i><span>Laravel</span><i>•</i><span>RESTful APIs</span><i>•</i><span>Firebase</span><i>•</i><span>MySQL</span><i>•</i><span>Cloud Firestore</span><i>•</i><span>MVVM</span><i>•</i><span>Clean Architecture</span><i>•</i><span>Java</span><i>•</i><span>C++</span><i>•</i><span>Git</span><i>•</i><span>Figma</span><i>•</i><span>Postman</span><i>•</i>
       </div>
       <div class="marquee-group" aria-hidden="true">
-        <span>Django</span><i>•</i><span>Next.js</span><i>•</i><span>React</span><i>•</i><span>Django REST Framework</span><i>•</i><span>Node.js</span><i>•</i><span>PostgreSQL</span><i>•</i><span>TypeScript</span><i>•</i><span>Celery</span><i>•</i><span>Redis</span><i>•</i><span>Tailwind CSS</span><i>•</i><span>Docker</span><i>•</i><span>Nginx</span><i>•</i><span>AWS</span><i>•</i><span>MongoDB</span><i>•</i>
+        <span>Flutter</span><i>•</i><span>Dart</span><i>•</i><span>Laravel</span><i>•</i><span>RESTful APIs</span><i>•</i><span>Firebase</span><i>•</i><span>MySQL</span><i>•</i><span>Cloud Firestore</span><i>•</i><span>MVVM</span><i>•</i><span>Clean Architecture</span><i>•</i><span>Java</span><i>•</i><span>C++</span><i>•</i><span>Git</span><i>•</i><span>Figma</span><i>•</i><span>Postman</span><i>•</i>
       </div>
     </div>
   </div>
@@ -93,23 +127,25 @@
     <section id="about" class="section">
       <div class="container">
         <span class="eyebrow">01 · About</span>
-        <h2 class="reveal">Behind every stable system is<br />someone who sweats the small<br />things.</h2>
+        <h2 class="reveal">Behind every smooth app is<br />someone who refuses to<br />cut corners.</h2>
 
         <div class="about-grid reveal">
           <figure class="about-img">
-            <div class="img-placeholder warm"></div>
-            <figcaption><strong>"Ship it, then make it better."</strong><small>At the desk, late 2025</small></figcaption>
+            <div class="img-placeholder warm">
+              <img src="assets/resume_photo.png" alt="Thea Chandy" onerror="this.remove()" />
+            </div>
+            <figcaption><strong>"Make money with code, grow money with business, multiply money with investing."</strong><small>Phnom Penh · Building every day</small></figcaption>
           </figure>
           <div class="about-text">
-            <p>I'm a developer who cares about the parts most people never see — the database indexes, the error states, the deploy scripts that run at 2am without anyone noticing. Over the years I've built platforms for startups, agencies and established businesses, owning features from the first sketch to production.</p>
-            <p>Today I work mostly with Python, Django, React and Next.js, shipping products that handle real traffic, real payments and real customers. I like small teams, clear goals and code that the next developer can read without a guide.</p>
-            <p>When I'm not building client work, I'm experimenting with side projects, games and tools — always learning the thing I'll need on the next project.</p>
+            <p>I'm Thea Chandy — a self-taught Flutter developer and Information Technology Engineering student at the Royal University of Phnom Penh. I taught myself mobile development from scratch because I wanted to build real things, not just study theory. So far I've designed and shipped 3+ cross-platform apps end to end, balancing university coursework with hands-on building.</p>
+            <p>I care deeply about the craft behind every screen: crisp UI/UX, clean state management, and maintainable MVVM and Clean Architecture backed by Laravel RESTful APIs or Firebase. I'm driven by constant growth — right now I'm sharpening my engineering skills and discipline every day, working toward my bigger goal of founding my own startup and becoming the kind of dependable, self-made builder people can count on.</p>
+            <p>Outside of class and coding, I document my journey and share the apps I build on TikTok — keeping myself accountable, connecting with other learners, and showing the real work behind each project.</p>
 
             <div class="about-stats">
-              <div><strong>1.5+</strong><small>Years full-time industry</small></div>
-              <div><strong>8+</strong><small>Products shipped</small></div>
-              <div><strong>4</strong><small>Companies worked with</small></div>
-              <div><strong>10+</strong><small>Technologies in production</small></div>
+              <div><strong>3+</strong><small>Mobile apps built</small></div>
+              <div><strong>10+</strong><small>Tools &amp; frameworks</small></div>
+              <div><strong>2</strong><small>Languages (Khmer &amp; English)</small></div>
+              <div><strong>100%</strong><small>Self-taught Flutter</small></div>
             </div>
           </div>
         </div>
@@ -120,7 +156,10 @@
     <section id="resume" class="section">
       <div class="container">
         <span class="eyebrow">02 · Resume</span>
-        <h2 class="reveal">Every step so far<br /><span class="muted">taught me something<br />the last one could not.</span></h2>
+        <div class="split-head">
+          <h2 class="reveal">The foundation behind<br /><span class="muted">everything I am<br />building next.</span></h2>
+          <a href="assets/Thea_Chandy_CV.pdf" download class="btn btn-light resume-cv reveal">Download CV <span>↓</span></a>
+        </div>
 
         <h4 class="resume-group reveal">Education</h4>
         <div class="exp-list">
@@ -183,30 +222,22 @@
 
       <div class="container">
         <div class="projects">
-          <a href="#" class="project big reveal">
+          <a href="https://github.com/Chandy-Thea/QDev-Application" target="_blank" rel="noopener noreferrer" class="project big reveal">
             <div class="project-scene">
-              <span class="light-bar"></span><span class="lamp"></span>
-              <div class="screen p-qa">
-                <div class="p-title">Q&amp;A</div>
-                <div class="p-sub">Ask. Answer. Learn together.</div>
-              </div>
+              <img src="assets/project1.png" alt="QDev — Q&amp;A Application showcase" loading="lazy" />
             </div>
             <div class="project-meta">
               <div>
                 <small>Flutter · MVVM · Laravel REST API · MySQL</small>
-                <strong>Q&amp;A Application</strong>
+                <strong>QDev — Q&amp;A Application</strong>
                 <p class="project-desc">A community-driven knowledge-sharing platform for IT students, handling dynamic discussions, user feeds and data management.</p>
               </div>
               <span class="arrow">↗</span>
             </div>
           </a>
-          <a href="#" class="project big reveal">
+          <a href="https://github.com/Chandy-Thea/MoMo-Application" target="_blank" rel="noopener noreferrer" class="project big reveal">
             <div class="project-scene">
-              <span class="light-bar"></span><span class="lamp"></span>
-              <div class="screen p-momo">
-                <div class="p-title">Momo</div>
-                <div class="p-sub">Your notes, synced everywhere.</div>
-              </div>
+              <img src="assets/project2.png" alt="Momo — Minimalist Note App showcase" loading="lazy" />
             </div>
             <div class="project-meta">
               <div>
@@ -217,13 +248,9 @@
               <span class="arrow">↗</span>
             </div>
           </a>
-          <a href="#" class="project big reveal">
+          <a href="https://github.com/Chandy-Thea/CodeLane-Application" target="_blank" rel="noopener noreferrer" class="project big reveal">
             <div class="project-scene">
-              <span class="light-bar"></span><span class="lamp"></span>
-              <div class="screen p-lane">
-                <div class="p-title">Code-Lane</div>
-                <div class="p-road"><i></i><i></i><i></i><i></i></div>
-              </div>
+              <img src="assets/project3.png" alt="CodeLane — Developer Roadmap App showcase" loading="lazy" />
             </div>
             <div class="project-meta">
               <div>
@@ -242,13 +269,13 @@
     <section id="stack" class="section">
       <div class="container">
         <span class="eyebrow">04 · Stack</span>
-        <h2 class="reveal">Tools I reach for,<br />honestly rated.</h2>
+        <h2 class="reveal">The tools I build with<br />every day.</h2>
 
         <div class="tools-grid reveal">
           <div class="tool-box"><h5>Programming Languages</h5><div class="chips"><span>Dart</span><span>Java</span><span>C++</span><span>C</span></div></div>
-          <div class="tool-box"><h5>Frontend</h5><div class="chips"><span>Flutter</span><span>Dart</span></div></div>
-          <div class="tool-box"><h5>Backend</h5><div class="chips"><span>Laravel</span><span>RESTful APIs</span><span>Firebase</span></div></div>
-          <div class="tool-box"><h5>Databases</h5><div class="chips"><span>MySQL</span><span>Firestore</span></div></div>
+          <div class="tool-box"><h5>Mobile &amp; Architecture</h5><div class="chips"><span>Flutter</span><span>MVVM</span><span>Clean Architecture</span><span>State Management</span><span>UI/UX</span></div></div>
+          <div class="tool-box"><h5>Backend</h5><div class="chips"><span>Laravel</span><span>RESTful APIs</span><span>Firebase</span><span>Firebase Auth</span></div></div>
+          <div class="tool-box"><h5>Databases</h5><div class="chips"><span>MySQL</span><span>Cloud Firestore</span></div></div>
           <div class="tool-box"><h5>Tools</h5><div class="chips"><span>VS Code</span><span>Android Studio</span><span>IntelliJ IDEA</span><span>Git</span><span>GitHub</span><span>Postman</span><span>Figma</span></div></div>
           <div class="tool-box"><h5>Languages &amp; Soft Skills</h5><div class="chips"><span>Khmer (Native)</span><span>English (Intermediate)</span><span>Team collaboration</span><span>Independent learning</span><span>Fast learning</span></div></div>
         </div>
@@ -259,22 +286,22 @@
     <section id="faq" class="section">
       <div class="container">
         <span class="eyebrow">05 · FAQ</span>
-        <h2 class="reveal">Questions people usually ask<br />before we start.</h2>
+        <h2 class="reveal">Questions people usually ask<br />before we work together.</h2>
 
         <div class="faq-grid">
           <aside class="faq-card reveal">
             <span class="faq-icon">?</span>
             <strong>Have a question that's not listed?</strong>
-            <small>Send it over — I usually reply within a day.</small>
+            <small>Send it over — I usually reply within 24 hours.</small>
             <a href="#contact" class="btn btn-ghost btn-sm">Ask me directly →</a>
           </aside>
           <div class="accordion faq-acc">
-            <details class="acc-item"><summary><span>What kind of projects do you take on?</span><i>+</i></summary><p>Web apps, SaaS products, dashboards, APIs and marketing sites — anything where reliability and quality matter.</p></details>
-            <details class="acc-item"><summary><span>What does a typical project cost?</span><i>+</i></summary><p>It depends on scope. After a short call I'll send a fixed quote or a weekly rate, whichever fits better.</p></details>
-            <details class="acc-item"><summary><span>Do you work with existing codebases?</span><i>+</i></summary><p>Yes. I'm comfortable jumping into legacy projects, untangling them and shipping improvements safely.</p></details>
-            <details class="acc-item"><summary><span>How long until a first version?</span><i>+</i></summary><p>Most MVPs reach a usable staging version in 2–4 weeks.</p></details>
-            <details class="acc-item"><summary><span>Which time zones do you work with?</span><i>+</i></summary><p>Clients worldwide. I keep a few hours of overlap with your working day for calls and quick feedback.</p></details>
-            <details class="acc-item"><summary><span>What happens after launch?</span><i>+</i></summary><p>I offer ongoing maintenance and support, or a clean handover with documentation for your team.</p></details>
+            <details class="acc-item"><summary><span>What kind of opportunities are you open to?</span><i>+</i></summary><p>I'm open to Flutter developer internships, junior mobile roles, and freelance or collaborative app projects where I can ship real work and keep growing.</p></details>
+            <details class="acc-item"><summary><span>What kind of apps do you build?</span><i>+</i></summary><p>Cross-platform iOS and Android apps with Flutter &amp; Dart — covering clean UI/UX, state management, and backend integration with Laravel RESTful APIs, Firebase, and MySQL.</p></details>
+            <details class="acc-item"><summary><span>Are you available while studying at university?</span><i>+</i></summary><p>Yes. I'm currently studying IT Engineering at the Royal University of Phnom Penh, and I manage my schedule carefully to stay reliable for internships, part-time roles, and project deadlines.</p></details>
+            <details class="acc-item"><summary><span>Do you handle both the mobile UI and the backend?</span><i>+</i></summary><p>Yes. My main focus is Flutter development using MVVM and Clean Architecture, and I also build and connect backends with Laravel RESTful APIs, Firebase Auth, Cloud Firestore, and MySQL.</p></details>
+            <details class="acc-item"><summary><span>Can you work on-site or remotely?</span><i>+</i></summary><p>Both. I'm based in Phnom Penh, Cambodia for on-site or hybrid teams, and I'm comfortable collaborating remotely in Khmer or English.</p></details>
+            <details class="acc-item"><summary><span>How do we get started?</span><i>+</i></summary><p>Reach out via email, LinkedIn, or phone below — I'll get back to you within 24 hours to talk through the role or project.</p></details>
           </div>
         </div>
       </div>
@@ -286,39 +313,56 @@
         <div class="reveal">
           <span class="eyebrow">06 · Contact</span>
           <h2>Have something in<br />mind? Let us talk it<br />through.</h2>
-          <p class="contact-sub">Tell me a bit about your project and I'll get back to you within 24 hours with next steps.</p>
+          <p class="contact-sub">Whether it's an internship, a junior role, or a Flutter app idea — reach out directly and I'll reply within 24 hours.</p>
           <ul class="contact-list">
-            <li><span class="ci">✉</span><div><small>Email</small><a href="mailto:hello@yourname.dev">hello@yourname.dev</a></div></li>
-            <li><span class="ci">☏</span><div><small>Phone</small><a href="tel:+10000000000">+1 000 000 0000</a></div></li>
+            <li><span class="ci">☏</span><div><small>Phone</small><span><a href="tel:+85566582463">(+855) 66 582 463</a> / <a href="tel:+85516292865">16 292 865</a></span></div></li>
             <li><span class="ci">◷</span><div><small>Response time</small><span>Within 24 hours</span></div></li>
-            <li><span class="ci">⌖</span><div><small>Location</small><span>Your City · Remote worldwide</span></div></li>
+            <li><span class="ci">⌖</span><div><small>Location</small><span>Phnom Penh, Cambodia · Remote</span></div></li>
           </ul>
+          <div class="contact-actions">
+            <a href="mailto:realtheachandy@gmail.com" class="btn btn-orange">Email me <span>↗</span></a>
+            <button type="button" class="btn btn-ghost copy-email" data-copy="realtheachandy@gmail.com">Copy email</button>
+          </div>
         </div>
 
-        <form class="contact-form reveal" onsubmit="event.preventDefault(); this.querySelector('.form-ok').hidden=false; this.reset();">
-          <div class="row">
-            <label>Your name<input type="text" placeholder="John Doe" required /></label>
-            <label>Email<input type="email" placeholder="john@company.com" required /></label>
+        <div class="contact-card reveal">
+          <span class="contact-card-label">Connect with me</span>
+          <div class="contact-links">
+            <a href="mailto:realtheachandy@gmail.com" class="contact-link">
+              <span class="cl-icon">@</span>
+              <div class="cl-info"><strong>Gmail</strong><small>realtheachandy@gmail.com</small></div>
+              <span class="arrow">↗</span>
+            </a>
+            <a href="https://t.me/Chandy33" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="cl-icon">TG</span>
+              <div class="cl-info"><strong>Telegram</strong><small>@Chandy33</small></div>
+              <span class="arrow">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/thea-chandy-1b8a053a3/" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="cl-icon">in</span>
+              <div class="cl-info"><strong>LinkedIn</strong><small>thea-chandy</small></div>
+              <span class="arrow">↗</span>
+            </a>
+            <a href="https://github.com/Chandy-Thea" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="cl-icon">GH</span>
+              <div class="cl-info"><strong>GitHub</strong><small>@Chandy-Thea</small></div>
+              <span class="arrow">↗</span>
+            </a>
+            <a href="https://www.tiktok.com/@gidan.dev" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="cl-icon">TT</span>
+              <div class="cl-info"><strong>TikTok</strong><small>@gidan.dev</small></div>
+              <span class="arrow">↗</span>
+            </a>
           </div>
-          <label>Company / Project<input type="text" placeholder="Acme Inc." /></label>
-          <div class="budget">
-            <small>Budget range</small>
-            <div class="chips selectable">
-              <button type="button">&lt; $1k</button><button type="button" class="active">$1k – $5k</button><button type="button">$5k – $10k</button><button type="button">$10k+</button>
-            </div>
-          </div>
-          <label>Project details<textarea rows="4" placeholder="Tell me about your goals, timeline and anything else useful…" required></textarea></label>
-          <button type="submit" class="btn btn-orange">Send message <span>→</span></button>
-          <p class="form-ok" hidden>Thanks! Your message has been sent.</p>
-        </form>
+        </div>
       </div>
     </section>
 
-    <!-- ============ BOOK A CALL MARQUEE ============ -->
+    <!-- ============ CTA MARQUEE ============ -->
     <a href="#contact" class="cta-marquee">
       <div class="marquee-track">
-        <div class="marquee-group"><span>Book a call</span><i>•</i><span>Book a call</span><i>•</i><span>Book a call</span><i>•</i><span>Book a call</span><i>•</i></div>
-        <div class="marquee-group" aria-hidden="true"><span>Book a call</span><i>•</i><span>Book a call</span><i>•</i><span>Book a call</span><i>•</i><span>Book a call</span><i>•</i></div>
+        <div class="marquee-group"><span>Let's talk</span><i>•</i><span>Let's talk</span><i>•</i><span>Let's talk</span><i>•</i><span>Let's talk</span><i>•</i></div>
+        <div class="marquee-group" aria-hidden="true"><span>Let's talk</span><i>•</i><span>Let's talk</span><i>•</i><span>Let's talk</span><i>•</i><span>Let's talk</span><i>•</i></div>
       </div>
     </a>
 
@@ -326,10 +370,10 @@
     <footer class="footer">
       <div class="container footer-grid">
         <div>
-          <h3>Want to build with <em>Your Name</em>?</h3>
-          <p>Full stack developer crafting reliable products for startups and businesses around the world.</p>
+          <h3>Want to build with <em>Chandy</em>?</h3>
+          <p>Flutter developer &amp; IT Engineering student crafting clean, reliable cross-platform mobile apps.</p>
           <div class="socials">
-            <a href="#" aria-label="GitHub">GH</a><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="X">X</a><a href="#" aria-label="Email">@</a>
+            <a href="https://github.com/Chandy-Thea" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/thea-chandy-1b8a053a3/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a><a href="https://www.tiktok.com/@gidan.dev" target="_blank" rel="noopener noreferrer" aria-label="TikTok">TT</a><a href="https://t.me/Chandy33" target="_blank" rel="noopener noreferrer" aria-label="Telegram">TG</a><a href="mailto:realtheachandy@gmail.com" aria-label="Email">@</a>
           </div>
         </div>
         <nav class="footer-links">
@@ -337,7 +381,7 @@
         </nav>
       </div>
       <div class="container footer-bottom">
-        <small>© <span id="year"></span> Your Name. All rights reserved.</small>
+        <small>© <span id="year"></span> Thea Chandy. All rights reserved.</small>
         <a href="#" class="to-top">Back to top ↑</a>
       </div>
     </footer>
