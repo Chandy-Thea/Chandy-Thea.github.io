@@ -22,6 +22,20 @@ if (menuToggle && mobileMenu) {
   window.addEventListener('resize', () => { if (window.innerWidth > 900 && mobileMenu.classList.contains('open')) setMenu(false); });
 }
 
+// Image skeleton loading
+document.querySelectorAll('img').forEach((img) => {
+  const markLoaded = () => {
+    img.classList.add('loaded');
+    img.closest('.profile-photo, .img-placeholder, .project-scene')?.classList.add('img-loaded');
+  };
+  if (img.complete && img.naturalWidth > 0) {
+    markLoaded();
+  } else {
+    img.addEventListener('load', markLoaded, { once: true });
+    img.addEventListener('error', markLoaded, { once: true });
+  }
+});
+
 // Reveal on scroll
 const io = new IntersectionObserver((entries) => {
   entries.forEach((e) => {
